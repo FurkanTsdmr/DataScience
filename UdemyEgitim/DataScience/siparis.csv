@@ -1,0 +1,501 @@
+tarih,urun,kategori,tutar,durum
+2026-09-01,Vegan,SANDVIC,156.81,satis
+2026-09-01,Espresso,KAHVE,112.24,satis
+2026-09-01,Cold brew,soguk_icecek,49.55,satis
+2026-09-01,Filtre,KAHVE,149.44,satis
+2026-09-01,Çay,Cay,48.57,satis
+2026-09-01,Filtre,Kahve,199.16,satis
+2026-09-01,Bitki çayı,Cay,62.07,satis
+2026-09-02,Değirmen,aksesuar,1019.41,satis
+2026-09-02,Vegan,sandvic,252.31,satis
+2026-09-02,Vegan, sandvic ,364.88,satis
+2026-09-02,Matcha,CAY,90.57,satis
+2026-09-02,Filtre,kahve,151.26,satis
+2026-09-02,Demleme aleti,AKSESUAR,456.84,satis
+2026-09-02,Filtre,kahve,66.9,satis
+2026-09-03,Mocha,kahve,93.92,satis
+2026-09-03,Kolombiya,Paket_kahve,536.47,satis
+2026-09-03,Bitki çayı,cay,61.8,satis
+2026-09-03,Çay,cay,53.92,satis
+2026-09-04,Limonata,soguk_icecek,276.19,satis
+2026-09-04,Mocha,kahve,101.49,satis
+2026-09-04,Ice latte,soguk_icecek,71.41,satis
+2026-09-04,Etiyopya,paket_kahve,615.93,satis
+2026-09-04,Bitki çayı,cay,86.95,satis
+2026-09-04,Filtre,Kahve,269.1,satis
+2026-09-04,Kurabiye,Tatli,41.4,satis
+2026-09-04,Hindi füme,sandvic,165.9,satis
+2026-09-04,Vegan, sandvic ,1212.07,iade
+2026-09-05,Latte,KAHVE,245.87,satis
+2026-09-05,Matcha,cay,45.98,satis
+2026-09-05,Fincan seti,aksesuar,709.8,satis
+2026-09-05,Limonata,soguk_icecek,82.86,satis
+2026-09-05,Filtre,kahve,133.28,satis
+2026-09-05,Hindi füme,sandvic,164.47,satis
+2026-09-05,Tiramisu,tatli,185.07,satis
+2026-09-06,Termos, aksesuar ,562.25,satis
+2026-09-06,Değirmen, aksesuar ,389.82,satis
+2026-09-06,Mocha,kahve,99.63,satis
+2026-09-06,Matcha,Cay,34.02,satis
+2026-09-06,Peynirli,sandvic,232.65,satis
+2026-09-06,Mocha,kahve,68.91,satis
+2026-09-06,Vegan,sandvic,210.14,satis
+2026-09-06,Espresso,Kahve,98.07,satis
+2026-09-06,Çay,cay,123.74,satis
+2026-09-07,Çay,Cay,16.71,satis
+2026-09-07,Kurabiye, tatli ,146.22,satis
+2026-09-07,Latte,kahve,98.54,satis
+2026-09-07,Matcha,Cay,36.05,satis
+2026-09-07,Limonata,SOGUK_ICECEK,521.03,satis
+2026-09-08,Peynirli,Sandvic,222.5,satis
+2026-09-08,Etiyopya,PAKET_KAHVE,228.99,satis
+2026-09-08,Espresso,Kahve,64.5,iade
+2026-09-09,Çay,cay,47.17,satis
+2026-09-09,Kurabiye,tatli,139.99,satis
+2026-09-09,Kolombiya,paket_kahve,282.61,satis
+2026-09-09,Değirmen,aksesuar,385.06,satis
+2026-09-09,Brezilya,Paket_kahve,266.72,satis
+2026-09-10,Limonata,soguk_icecek,126.62,satis
+2026-09-10,Vegan,SANDVIC,223.37,satis
+2026-09-10,Mocha,kahve,137.14,satis
+2026-09-10,Kurabiye,TATLI,67.18,satis
+2026-09-10,Limonata,SOGUK_ICECEK,83.48,satis
+2026-09-10,Limonata, soguk_icecek ,325.72,satis
+2026-09-10,Tiramisu,TATLI,107.5,satis
+2026-09-11,Tiramisu,tatli,241.85,satis
+2026-09-11,Matcha,cay,217.77,satis
+2026-09-11,Peynirli,sandvic,286.03,satis
+2026-09-11,Mocha,Kahve,122.77,satis
+2026-09-11,Cold brew,soguk_icecek,238.67,satis
+2026-09-11,Matcha,CAY,23.12,iade
+2026-09-11,Brownie,tatli,209.69,satis
+2026-09-11,Hindi füme,sandvic,74.46,satis
+2026-09-11,Etiyopya,paket_kahve,242.79,iade
+2026-09-11,Latte,kahve,113.27,satis
+2026-09-11,Cheesecake,Tatli,120.38,satis
+2026-09-11,Tavuklu,Sandvic,86.34,satis
+2026-09-11,Ice latte,SOGUK_ICECEK,79.24,satis
+2026-09-11,Espresso,kahve,226.58,satis
+2026-09-12,Filtre,kahve,107.16,satis
+2026-09-12,Vegan,SANDVIC,78.38,satis
+2026-09-12,Limonata,soguk_icecek,247.34,satis
+2026-09-12,Mocha,KAHVE,100.53,satis
+2026-09-12,Latte,Kahve,74.89,satis
+2026-09-12,Espresso,kahve,337.9,satis
+2026-09-12,Brownie,TATLI,565.42,satis
+2026-09-12,Cold brew,Soguk_icecek,50.31,satis
+2026-09-12,Soda,soguk_icecek,79.78,satis
+2026-09-12,Brezilya,PAKET_KAHVE,91.37,satis
+2026-09-12,Latte,kahve,141.35,satis
+2026-09-12,Ice latte,Soguk_icecek,150.68,satis
+2026-09-13,Mocha,kahve,194.62,satis
+2026-09-13,Latte,kahve,147.55,satis
+2026-09-13,Değirmen,aksesuar,,satis
+2026-09-13,Filtre,kahve,144.07,satis
+2026-09-13,Espresso,Kahve,227.0,satis
+2026-09-13,Chai,CAY,33.55,satis
+2026-09-13,Etiyopya,PAKET_KAHVE,252.15,satis
+2026-09-13,Çay,Cay,24.03,satis
+2026-09-13,Ice latte,soguk_icecek,151.9,satis
+2026-09-14,Ice latte,soguk_icecek,93.79,satis
+2026-09-14,Matcha,cay,109.76,satis
+2026-09-14,Matcha,cay,95.86,satis
+2026-09-14,Cheesecake,tatli,148.78,satis
+2026-09-14,Soda,soguk_icecek,219.51,satis
+2026-09-14,Espresso,kahve,128.99,satis
+2026-09-14,Hindi füme,sandvic,373.39,satis
+2026-09-14,Tiramisu,Tatli,249.86,satis
+2026-09-14,Filtre,kahve,273.75,satis
+2026-09-14,Brownie,tatli,213.92,satis
+2026-09-14,Hindi füme,SANDVIC,204.32,satis
+2026-09-15,Çay,cay,57.11,satis
+2026-09-15,Kurabiye,Tatli,43.46,satis
+2026-09-15,Espresso,Kahve,45.44,satis
+2026-09-15,Latte,Kahve,195.22,satis
+2026-09-15,Tiramisu,tatli,241.22,satis
+2026-09-15,Espresso,KAHVE,75.38,satis
+2026-09-15,Espresso,kahve,97.4,satis
+2026-09-15,Latte,kahve,111.49,satis
+2026-09-15,Bitki çayı,cay,65.95,satis
+2026-09-15,Tavuklu,sandvic,350.27,satis
+2026-09-15,Brezilya,paket_kahve,250.57,satis
+2026-09-16,Mocha,kahve,242.54,iade
+2026-09-16,Etiyopya, paket_kahve ,223.21,satis
+2026-09-16,Soda,SOGUK_ICECEK,80.79,satis
+2026-09-16,Espresso,kahve,109.18,satis
+2026-09-16,Espresso, kahve ,103.04,satis
+2026-09-16,Latte,kahve,86.18,satis
+2026-09-16,Mocha,Kahve,55.25,satis
+2026-09-16,Brownie,tatli,45.98,satis
+2026-09-17,Termos,Aksesuar,822.58,satis
+2026-09-17,Kurabiye,tatli,58.5,satis
+2026-09-17,Filtre,kahve,84.69,iade
+2026-09-17,Brezilya,Paket_kahve,591.74,satis
+2026-09-18,Kurabiye,tatli,73.12,satis
+2026-09-18,Termos,Aksesuar,1196.27,satis
+2026-09-18,Cheesecake,Tatli,178.01,satis
+2026-09-18,Mocha,kahve,92.21,iade
+2026-09-18,Cheesecake,Tatli,136.54,satis
+2026-09-18,Mocha,kahve,398.9,satis
+2026-09-18,Latte,Kahve,131.14,satis
+2026-09-18,Brezilya, paket_kahve ,474.2,satis
+2026-09-18,Kenya,PAKET_KAHVE,261.88,satis
+2026-09-18,Chai,cay,74.44,satis
+2026-09-18,Peynirli,SANDVIC,342.44,satis
+2026-09-18,Filtre,kahve,138.76,satis
+2026-09-18,Hindi füme,sandvic,350.14,satis
+2026-09-18,Cheesecake,tatli,211.39,satis
+2026-09-19,Matcha,CAY,53.64,satis
+2026-09-19,Espresso,kahve,90.77,satis
+2026-09-19,Mocha,kahve,157.3,satis
+2026-09-19,Değirmen,Aksesuar,829.89,iade
+2026-09-19,Matcha,cay,131.54,satis
+2026-09-20,Ice latte,soguk_icecek,139.0,satis
+2026-09-20,Kurabiye,TATLI,81.05,satis
+2026-09-20,Vegan,sandvic,101.78,satis
+2026-09-20,Espresso,Kahve,130.48,satis
+2026-09-20,Kolombiya,paket_kahve,360.75,satis
+2026-09-20,Cold brew,soguk_icecek,134.45,satis
+2026-09-21,Filtre,kahve,154.04,satis
+2026-09-21,Tiramisu,Tatli,391.13,satis
+2026-09-21,Mocha, kahve ,203.01,satis
+2026-09-21,Mocha,kahve,61.83,satis
+2026-09-21,Hindi füme,SANDVIC,78.3,iade
+2026-09-21,Filtre,Kahve,47.53,satis
+2026-09-21,Bitki çayı,Cay,68.64,satis
+2026-09-21,Cheesecake,tatli,228.71,satis
+2026-09-22,Çay,Cay,94.44,satis
+2026-09-22,Espresso,kahve,149.81,satis
+2026-09-22,Peynirli, sandvic ,337.09,satis
+2026-09-22,Filtre,KAHVE,288.07,satis
+2026-09-22,Mocha,KAHVE,94.65,satis
+2026-09-22,Vegan,sandvic,160.39,satis
+2026-09-22,Brownie,tatli,126.8,satis
+2026-09-22,Termos,Aksesuar,1431.36,satis
+2026-09-22,Hindi füme,Sandvic,110.67,iade
+2026-09-23,Filtre,Kahve,213.67,satis
+2026-09-23,Brezilya,PAKET_KAHVE,,satis
+2026-09-23,Mocha,kahve,235.4,satis
+2026-09-23,Filtre,Kahve,104.05,satis
+2026-09-23,Demleme aleti,aksesuar,,satis
+2026-09-23,Etiyopya, paket_kahve ,279.3,satis
+2026-09-24,Soda,Soguk_icecek,298.47,satis
+2026-09-24,Espresso,kahve,37.74,satis
+2026-09-24,Mocha,KAHVE,205.37,satis
+2026-09-24,Bitki çayı,cay,22.0,satis
+2026-09-24,Etiyopya,paket_kahve,861.13,satis
+2026-09-24,Latte,kahve,45.59,satis
+2026-09-24,Mocha,KAHVE,96.37,satis
+2026-09-24,Kurabiye,tatli,102.83,satis
+2026-09-25,Tiramisu,TATLI,49.75,satis
+2026-09-25,Espresso,kahve,224.46,satis
+2026-09-25,Fincan seti,aksesuar,783.35,satis
+2026-09-25,Peynirli,Sandvic,222.64,satis
+2026-09-25,Cold brew,Soguk_icecek,45.12,satis
+2026-09-25,Espresso,kahve,166.97,satis
+2026-09-25,Cheesecake,TATLI,138.97,satis
+2026-09-25,Espresso,Kahve,604.06,satis
+2026-09-25,Espresso,KAHVE,116.3,satis
+2026-09-25,Bitki çayı,cay,68.44,satis
+2026-09-26,Filtre,kahve,43.0,satis
+2026-09-26,Filtre,kahve,112.41,satis
+2026-09-26,Bitki çayı,cay,41.98,satis
+2026-09-26,Cheesecake,TATLI,349.88,satis
+2026-09-26,Cheesecake,tatli,78.18,satis
+2026-09-26,Filtre, kahve ,105.66,satis
+2026-09-26,Chai,Cay,70.37,satis
+2026-09-27,Filtre,Kahve,115.63,satis
+2026-09-27,Espresso,kahve,210.86,satis
+2026-09-27,Hindi füme,SANDVIC,30.95,satis
+2026-09-28,Brezilya,paket_kahve,403.34,satis
+2026-09-28,Chai,cay,46.08,satis
+2026-09-28,Filtre,kahve,287.57,satis
+2026-09-28,Espresso,KAHVE,150.14,satis
+2026-09-28,Tavuklu,sandvic,108.91,satis
+2026-09-28,Hindi füme,sandvic,249.68,satis
+2026-09-28,Filtre,kahve,86.07,satis
+2026-09-29,Filtre,kahve,123.21,satis
+2026-09-29,Filtre,KAHVE,126.59,satis
+2026-09-29,Vegan,sandvic,141.08,satis
+2026-09-29,Cheesecake,TATLI,89.29,satis
+2026-09-29,Brezilya,paket_kahve,260.59,satis
+2026-09-29,Soda,soguk_icecek,46.69,satis
+2026-09-29,Latte,kahve,49.52,satis
+2026-09-30,Filtre,kahve,127.32,satis
+2026-09-30,Cold brew,Soguk_icecek,151.79,satis
+2026-09-30,Fincan seti,aksesuar,375.93,satis
+2026-09-30,Latte,kahve,64.12,satis
+2026-09-30,Filtre,Kahve,58.48,satis
+2026-09-30,Brezilya,paket_kahve,828.42,satis
+2026-09-30,Mocha,Kahve,92.69,satis
+2026-09-30,Matcha,cay,35.51,satis
+2026-09-30,Mocha,kahve,81.94,satis
+2026-09-30,Ice latte,Soguk_icecek,144.66,satis
+2026-09-30,Latte,kahve,63.4,satis
+2026-10-01,Hindi füme,sandvic,154.45,satis
+2026-10-01,Mocha,kahve,152.26,satis
+2026-10-01,Chai, cay ,56.07,satis
+2026-10-01,Espresso, kahve ,113.11,satis
+2026-10-01,Filtre,kahve,162.83,satis
+2026-10-01,Bitki çayı,cay,34.17,satis
+2026-10-01,Cheesecake,tatli,81.54,satis
+2026-10-01,Soda,soguk_icecek,146.12,satis
+2026-10-01,Filtre,kahve,862.48,satis
+2026-10-02,Fincan seti,aksesuar,158.31,satis
+2026-10-02,Tiramisu,tatli,190.45,satis
+2026-10-02,Çay,Cay,28.91,satis
+2026-10-02,Filtre,KAHVE,127.46,satis
+2026-10-02,Kenya,Paket_kahve,560.71,satis
+2026-10-02,Latte,kahve,137.18,satis
+2026-10-02,Filtre,Kahve,81.34,satis
+2026-10-02,Cold brew,Soguk_icecek,102.96,satis
+2026-10-02,Cold brew,Soguk_icecek,154.69,satis
+2026-10-02,Cold brew,soguk_icecek,136.14,satis
+2026-10-03,Tavuklu,sandvic,271.49,satis
+2026-10-03,Bitki çayı,cay,44.08,satis
+2026-10-03,Değirmen, aksesuar ,897.79,satis
+2026-10-03,Ice latte,SOGUK_ICECEK,245.01,satis
+2026-10-03,Etiyopya,paket_kahve,231.66,satis
+2026-10-03,Tavuklu,sandvic,541.95,satis
+2026-10-03,Hindi füme,Sandvic,247.83,satis
+2026-10-03,Tavuklu, sandvic ,150.58,satis
+2026-10-04,Espresso,Kahve,,satis
+2026-10-04,Mocha,Kahve,108.48,satis
+2026-10-04,Filtre,kahve,249.61,satis
+2026-10-04,Latte,KAHVE,121.35,satis
+2026-10-04,Kolombiya,Paket_kahve,882.82,satis
+2026-10-04,Kurabiye,Tatli,117.74,satis
+2026-10-04,Latte,Kahve,117.65,satis
+2026-10-04,Soda,soguk_icecek,285.9,satis
+2026-10-04,Latte,kahve,105.88,satis
+2026-10-04,Kenya,Paket_kahve,630.2,satis
+2026-10-05,Vegan, sandvic ,258.2,satis
+2026-10-05,Filtre,kahve,62.36,satis
+2026-10-05,Espresso,kahve,80.25,satis
+2026-10-05,Kolombiya,Paket_kahve,362.59,iade
+2026-10-05,Limonata,soguk_icecek,135.8,satis
+2026-10-06,Kurabiye,tatli,51.49,satis
+2026-10-06,Limonata,soguk_icecek,71.71,satis
+2026-10-06,Fincan seti, aksesuar ,919.32,satis
+2026-10-06,Limonata,soguk_icecek,170.6,satis
+2026-10-06,Kurabiye, tatli ,76.26,satis
+2026-10-06,Latte,Kahve,111.74,satis
+2026-10-06,Brownie,tatli,109.52,satis
+2026-10-06,Latte,kahve,146.08,satis
+2026-10-07,Hindi füme,sandvic,398.79,satis
+2026-10-07,Tiramisu,TATLI,177.55,satis
+2026-10-07,Espresso, kahve ,305.46,iade
+2026-10-07,Limonata,Soguk_icecek,292.46,satis
+2026-10-07,Mocha,Kahve,243.88,satis
+2026-10-07,Cheesecake,tatli,276.54,satis
+2026-10-07,Mocha, kahve ,389.47,satis
+2026-10-07,Kolombiya,Paket_kahve,802.72,satis
+2026-10-08,Bitki çayı,Cay,52.14,satis
+2026-10-08,Chai,cay,62.6,satis
+2026-10-08,Tavuklu,sandvic,181.86,satis
+2026-10-08,Etiyopya,paket_kahve,316.84,satis
+2026-10-08,Cheesecake,tatli,68.25,satis
+2026-10-08,Mocha,kahve,,satis
+2026-10-08,Filtre,kahve,60.7,satis
+2026-10-09,Etiyopya,Paket_kahve,210.09,satis
+2026-10-09,Cold brew,soguk_icecek,82.23,satis
+2026-10-09,Chai,cay,,satis
+2026-10-09,Cheesecake,tatli,231.2,satis
+2026-10-09,Latte,kahve,,satis
+2026-10-09,Etiyopya,Paket_kahve,803.88,satis
+2026-10-09,Kurabiye,tatli,129.11,satis
+2026-10-09,Değirmen,Aksesuar,614.39,satis
+2026-10-09,Latte,kahve,143.17,satis
+2026-10-09,Latte,Kahve,223.76,satis
+2026-10-09,Peynirli,SANDVIC,286.24,satis
+2026-10-10,Espresso,kahve,146.02,satis
+2026-10-10,Demleme aleti,AKSESUAR,485.75,satis
+2026-10-10,Kolombiya,Paket_kahve,674.53,satis
+2026-10-10,Matcha,Cay,55.18,satis
+2026-10-10,Mocha, kahve ,137.49,satis
+2026-10-10,Espresso,Kahve,152.74,satis
+2026-10-11,Ice latte,soguk_icecek,56.18,satis
+2026-10-11,Matcha, cay ,55.75,satis
+2026-10-11,Cold brew,Soguk_icecek,120.65,satis
+2026-10-11,Cheesecake,Tatli,256.47,satis
+2026-10-11,Cheesecake,Tatli,112.2,iade
+2026-10-12,Cold brew,Soguk_icecek,87.24,satis
+2026-10-12,Peynirli, sandvic ,386.3,satis
+2026-10-12,Demleme aleti,aksesuar,520.16,satis
+2026-10-12,Brezilya,paket_kahve,506.52,satis
+2026-10-12,Filtre,kahve,158.31,satis
+2026-10-12,Tavuklu,sandvic,246.26,satis
+2026-10-12,Chai,cay,60.3,satis
+2026-10-12,Filtre,kahve,103.0,satis
+2026-10-12,Cold brew,soguk_icecek,71.67,satis
+2026-10-12,Latte,kahve,165.5,satis
+2026-10-12,Bitki çayı,cay,59.7,satis
+2026-10-13,Brezilya,paket_kahve,388.49,satis
+2026-10-13,Latte,Kahve,207.56,satis
+2026-10-13,Mocha,Kahve,158.85,satis
+2026-10-13,Kenya,paket_kahve,216.85,satis
+2026-10-13,Soda,SOGUK_ICECEK,81.21,satis
+2026-10-13,Limonata,SOGUK_ICECEK,83.5,satis
+2026-10-13,Tiramisu, tatli ,251.8,satis
+2026-10-14,Vegan,Sandvic,259.76,satis
+2026-10-14,Chai,CAY,34.06,satis
+2026-10-14,Limonata,SOGUK_ICECEK,328.96,satis
+2026-10-14,Kolombiya,paket_kahve,322.51,satis
+2026-10-14,Mocha,KAHVE,86.48,satis
+2026-10-14,Brownie,tatli,124.44,satis
+2026-10-14,Brownie,Tatli,291.58,satis
+2026-10-14,Kurabiye,Tatli,251.34,satis
+2026-10-14,Mocha,kahve,94.1,satis
+2026-10-15,Cheesecake,tatli,147.83,satis
+2026-10-15,Filtre, kahve ,80.81,satis
+2026-10-15,Çay,Cay,45.12,satis
+2026-10-15,Tiramisu,TATLI,213.4,satis
+2026-10-15,Peynirli,sandvic,,satis
+2026-10-15,Peynirli,Sandvic,201.31,satis
+2026-10-15,Latte,kahve,100.48,satis
+2026-10-15,Limonata,soguk_icecek,91.48,satis
+2026-10-15,Tavuklu,sandvic,463.93,satis
+2026-10-16,Termos,Aksesuar,271.11,satis
+2026-10-16,Cold brew,Soguk_icecek,174.75,satis
+2026-10-16,Brownie,tatli,99.55,satis
+2026-10-16,Çay,Cay,166.26,satis
+2026-10-16,Termos,aksesuar,507.86,satis
+2026-10-16,Mocha,Kahve,51.55,satis
+2026-10-16,Vegan,sandvic,387.95,satis
+2026-10-17,Bitki çayı,cay,44.31,satis
+2026-10-17,Kenya,paket_kahve,248.39,satis
+2026-10-17,Matcha,cay,81.24,satis
+2026-10-18,Değirmen,AKSESUAR,909.42,satis
+2026-10-18,Tavuklu,sandvic,138.79,satis
+2026-10-18,Tiramisu,tatli,213.69,satis
+2026-10-18,Cheesecake,tatli,77.0,satis
+2026-10-18,Filtre,kahve,145.22,satis
+2026-10-18,Latte,KAHVE,74.28,satis
+2026-10-18,Matcha,cay,135.92,satis
+2026-10-18,Espresso,kahve,43.64,satis
+2026-10-18,Filtre,kahve,163.25,satis
+2026-10-18,Bitki çayı,Cay,38.37,satis
+2026-10-19,Değirmen, aksesuar ,230.77,satis
+2026-10-19,Fincan seti,Aksesuar,893.32,satis
+2026-10-19,Demleme aleti,Aksesuar,518.65,satis
+2026-10-19,Limonata,soguk_icecek,361.08,satis
+2026-10-19,Latte, kahve ,42.01,satis
+2026-10-19,Matcha,cay,104.16,satis
+2026-10-19,Filtre,Kahve,186.67,satis
+2026-10-19,Filtre,Kahve,84.0,satis
+2026-10-20,Espresso,kahve,446.57,satis
+2026-10-20,Ice latte,soguk_icecek,98.67,satis
+2026-10-20,Cold brew,soguk_icecek,95.49,satis
+2026-10-20,Mocha, kahve ,62.03,satis
+2026-10-20,Filtre,kahve,129.81,satis
+2026-10-20,Latte,Kahve,126.26,satis
+2026-10-20,Brownie,tatli,,satis
+2026-10-20,Mocha,kahve,120.17,satis
+2026-10-20,Peynirli,Sandvic,194.49,satis
+2026-10-20,Kenya,paket_kahve,393.91,satis
+2026-10-21,Tavuklu,SANDVIC,74.7,satis
+2026-10-21,Vegan,sandvic,,satis
+2026-10-21,Termos,aksesuar,1019.36,satis
+2026-10-21,Tavuklu,sandvic,347.14,satis
+2026-10-21,Termos,Aksesuar,593.25,satis
+2026-10-21,Latte,KAHVE,82.71,satis
+2026-10-21,Bitki çayı,cay,67.42,satis
+2026-10-21,Mocha,Kahve,184.29,satis
+2026-10-21,Peynirli,sandvic,115.62,satis
+2026-10-22,Cold brew,Soguk_icecek,124.83,satis
+2026-10-22,Mocha,kahve,112.87,satis
+2026-10-22,Chai,cay,68.03,satis
+2026-10-22,Ice latte,Soguk_icecek,217.26,satis
+2026-10-22,Chai,cay,15.46,satis
+2026-10-22,Cheesecake,tatli,184.3,satis
+2026-10-22,Mocha,kahve,177.98,satis
+2026-10-23,Kenya,PAKET_KAHVE,517.74,satis
+2026-10-23,Filtre,kahve,61.53,satis
+2026-10-23,Latte,kahve,85.07,satis
+2026-10-23,Ice latte, soguk_icecek ,109.09,satis
+2026-10-23,Etiyopya,paket_kahve,727.83,satis
+2026-10-23,Demleme aleti, aksesuar ,195.2,satis
+2026-10-23,Brezilya,paket_kahve,146.43,satis
+2026-10-23,Etiyopya,paket_kahve,114.73,satis
+2026-10-23,Bitki çayı,cay,143.79,satis
+2026-10-23,Cold brew,soguk_icecek,422.15,satis
+2026-10-23,Espresso,kahve,132.63,satis
+2026-10-23,Çay,cay,24.44,satis
+2026-10-24,Vegan,sandvic,124.01,satis
+2026-10-24,Filtre,kahve,226.76,satis
+2026-10-24,Mocha,Kahve,62.69,satis
+2026-10-24,Filtre,kahve,156.84,satis
+2026-10-24,Brownie,Tatli,180.35,iade
+2026-10-24,Latte,KAHVE,29.51,satis
+2026-10-24,Latte,kahve,57.06,satis
+2026-10-25,Demleme aleti,aksesuar,832.13,satis
+2026-10-25,Espresso,Kahve,72.89,satis
+2026-10-25,Brezilya,paket_kahve,796.76,satis
+2026-10-25,Tavuklu,SANDVIC,204.22,satis
+2026-10-25,Filtre,kahve,207.61,satis
+2026-10-25,Filtre,Kahve,66.27,satis
+2026-10-26,Cheesecake,tatli,179.93,satis
+2026-10-26,Ice latte,soguk_icecek,131.33,satis
+2026-10-26,Tiramisu,tatli,264.94,satis
+2026-10-26,Brownie,Tatli,149.95,satis
+2026-10-26,Brezilya,Paket_kahve,612.16,satis
+2026-10-26,Ice latte,Soguk_icecek,171.47,satis
+2026-10-26,Peynirli,sandvic,406.76,satis
+2026-10-26,Mocha,kahve,77.85,satis
+2026-10-26,Çay,cay,74.42,satis
+2026-10-26,Brownie,Tatli,329.79,satis
+2026-10-27,Limonata,Soguk_icecek,85.2,satis
+2026-10-27,Çay,cay,37.48,satis
+2026-10-27,Cold brew,SOGUK_ICECEK,224.45,satis
+2026-10-27,Espresso,Kahve,,satis
+2026-10-27,Espresso,Kahve,85.02,satis
+2026-10-27,Cheesecake,tatli,406.66,satis
+2026-10-27,Tiramisu,tatli,62.31,satis
+2026-10-27,Kurabiye,Tatli,220.08,satis
+2026-10-27,Latte,kahve,138.1,iade
+2026-10-27,Tiramisu,tatli,119.49,satis
+2026-10-27,Kolombiya,PAKET_KAHVE,1231.24,satis
+2026-10-27,Mocha,kahve,110.18,satis
+2026-10-27,Latte,Kahve,76.96,satis
+2026-10-27,Filtre,KAHVE,120.8,iade
+2026-10-28,Tavuklu,SANDVIC,204.37,satis
+2026-10-28,Limonata,soguk_icecek,152.35,satis
+2026-10-28,Chai,cay,35.5,satis
+2026-10-28,Latte,Kahve,234.81,satis
+2026-10-28,Kolombiya,paket_kahve,431.84,satis
+2026-10-28,Matcha,cay,62.21,satis
+2026-10-28,Brezilya,Paket_kahve,184.52,satis
+2026-10-28,Cheesecake,tatli,66.91,satis
+2026-10-28,Brezilya,paket_kahve,960.88,satis
+2026-10-28,Soda,soguk_icecek,115.5,satis
+2026-10-28,Cheesecake,TATLI,188.29,satis
+2026-10-28,Limonata,SOGUK_ICECEK,228.1,satis
+2026-10-28,Hindi füme,Sandvic,307.61,satis
+2026-10-28,Bitki çayı,cay,94.19,satis
+2026-10-29,Cheesecake,Tatli,174.21,satis
+2026-10-29,Mocha,Kahve,64.9,satis
+2026-10-29,Matcha,CAY,88.8,satis
+2026-10-29,Chai,cay,,satis
+2026-10-29,Espresso,Kahve,151.34,satis
+2026-10-29,Espresso,kahve,160.48,satis
+2026-10-29,Filtre,kahve,209.9,satis
+2026-10-29,Tiramisu, tatli ,263.2,satis
+2026-10-29,Vegan,sandvic,504.38,satis
+2026-10-29,Vegan,sandvic,116.72,satis
+2026-10-30,Kenya,paket_kahve,426.38,satis
+2026-10-30,Mocha,KAHVE,142.77,satis
+2026-10-30,Brownie,tatli,72.75,satis
+2026-10-30,Kurabiye,Tatli,86.83,satis
+2026-10-30,Kolombiya,paket_kahve,244.17,satis
+2026-10-30,Espresso,kahve,281.18,satis
+2026-10-31,Latte,KAHVE,126.24,satis
+2026-10-31,Cheesecake,Tatli,132.79,satis
+2026-10-31,Brezilya,paket_kahve,349.26,satis
+2026-10-31,Latte,Kahve,104.1,satis
+2026-10-31,Kurabiye,TATLI,123.44,satis
+2026-10-31,Filtre,kahve,137.18,satis
+2026-10-31,Mocha,kahve,83.43,satis
+2026-10-31,Matcha,cay,58.88,satis
+2026-10-31,Espresso,kahve,59.23,satis
+2026-10-31,Hindi füme,sandvic,148.46,satis
+2026-10-31,Matcha,cay,56.93,satis
